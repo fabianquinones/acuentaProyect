@@ -1,0 +1,8 @@
+<resources>
+    <color name="red_acuenta">#DC2626</color>
+    <color name="red_acuenta_dark">#B91C1C</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray_text">#6B7280</color>
+    <color name="gold">#FBBF24</color>
+    <color name="background_light">#F3F4F6</color>
+</resources>

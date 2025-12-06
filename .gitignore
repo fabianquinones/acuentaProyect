@@ -1,0 +1,56 @@
+gitignore
+# Gradle files
+.gradle/
+build/
+app/build/!gradle-wrapper.jar
+
+# Android Studio / IntelliJ IDEA
+.idea/
+.navigation/
+*.iml
+*.ipr
+*.iws
+.settings/
+.project
+.classpath
+local.properties
+
+# Android Local configuration file
+# Contains path to SDK and sometimes keystore passwords
+local.properties
+
+# Log files
+*.log
+captures/
+
+# Keystore files (Seguridad: NUNCA subas tus claves privadas)
+*.jks
+*.keystore
+*.pem
+*.p12
+*.key
+
+# Google Services (JSON de configuración de Firebase/Google)
+# A menudo se ignora por seguridad, aunque si es un proyecto público de prueba a veces se incluye.
+# Se recomienda ignorarlo si es una app real.
+google-services.json
+
+# Generated files
+bin/
+gen/
+out/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Android Profiling
+*.hprof
+
+# Bundle artifacts
+*.apk
+*.aab
+
+# Kotlin specific
+.kotlin/

@@ -1,0 +1,39 @@
+{
+  "level": 2,
+  "title": "Ahorro",
+  "questions": [
+    {
+      "id": "1",
+      "question": "¿Qué es ahorrar?",
+      "options": [
+        "Gastar todo el sueldo",
+        "Guardar una parte del dinero",
+        "Pedir dinero prestado",
+        "Pagar más comisiones"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "2",
+      "question": "¿Cuál es un buen motivo para ahorrar?",
+      "options": [
+        "Un gusto o emergencia futura",
+        "Gastar más en cosas innecesarias",
+        "Pagar intereses altos",
+        "No pagar cuentas"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "3",
+      "question": "¿Qué ayuda a ahorrar mejor?",
+      "options": [
+        "Anotar mis gastos",
+        "No revisar mis cuentas",
+        "Usar siempre crédito",
+        "Prestar mi tarjeta"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

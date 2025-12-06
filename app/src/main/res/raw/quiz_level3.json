@@ -1,0 +1,39 @@
+{
+  "level": 3,
+  "title": "Métodos de pago",
+  "questions": [
+    {
+      "id": "1",
+      "question": "¿Qué es un presupuesto?",
+      "options": [
+        "Un tipo de deuda",
+        "Un registro de gastos e ingresos",
+        "Un método de ahorro rápido",
+        "Un préstamo bancario"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "2",
+      "question": "¿Qué significa pagar en cuotas?",
+      "options": [
+        "Pagar todo al contado",
+        "Pagar en varios pagos más pequeños",
+        "No pagar",
+        "Solo pagar intereses"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "3",
+      "question": "¿Cuál es una buena práctica al usar la tarjeta de débito?",
+      "options": [
+        "Gastar más de lo que gano",
+        "Revisar mi saldo antes de comprar",
+        "Prestar la tarjeta a amigos",
+        "Nunca revisar los movimientos"
+      ],
+      "correctIndex": 1
+    }
+  ]
+}

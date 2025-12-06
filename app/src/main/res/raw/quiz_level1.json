@@ -1,0 +1,39 @@
+{
+  "level": 1,
+  "title": "Presupuesto",
+  "questions": [
+    {
+      "id": "1",
+      "question": "¿Para qué sirve un presupuesto?",
+      "options": [
+        "Para gastar sin control",
+        "Para registrar ingresos y gastos",
+        "Para pedir un préstamo",
+        "Para pagar multas"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "2",
+      "question": "¿Qué es un gasto fijo?",
+      "options": [
+        "Un gasto que cambia cada día",
+        "Un gasto que ocurre una vez en la vida",
+        "Un gasto que se repite cada mes",
+        "Un gasto que no se paga"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "3",
+      "question": "Si gano $300.000 y gasto $250.000, ¿qué tengo?",
+      "options": [
+        "Deuda",
+        "Ahorro",
+        "Multa",
+        "Nada"
+      ],
+      "correctIndex": 1
+    }
+  ]
+}
